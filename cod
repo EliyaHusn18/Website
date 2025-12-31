@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <title>AESTHETIC CAFE FOR YOU AROUND MALAYSIA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+    <header>
+      <a class="navbar-brand">
+        <div class="logo-image">
+              <img src="image1/logo.png.png" class="img-fluid" style width="70px" height="70px">
+        </div>
+  </a>
+        <a class = "logo"> AESTHETICS CAFE </a>
+
+        <ul>
+        <li><a href="home.html">Home</a></li>
+        <div class="dropdown">
+            <button class="dropbtn">STATES
+              <i class="fa fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+              <a href="kualalumpur.html">Kuala Lumpur</a>
+              <a href="Penang.html">Pulau Pinang</a>
+              <a href="JohorBahru.html">Johor Bahru</a>
+            </div>
+          </div>
+          <li><a href="Gallery.html">Gallery</a></li>
+
+          <div class = "rightNav">
+            <a href="KnowUs.html" class="btn " ><span> OUR TEAM MEMBERS </span></a>
+        </div>
+      </ul>
+        </ul>
+    </header>
+    <br>
+    <section>
+        <div class = "content">
+            <h2> Looking for pleasing aesthetics for your Instagram feed? Look no further! We've pulled together the most Instagram-worthy cafes in Malaysia to make sure you have the perfect backdrop for your next photoshoot</h2>
+          
+        </div>
+        <div class = "container">
+          <!-- Slide Show -->
+<section>
+  <br>
+  <right>
+  <img class="mySlides" src="image1/The Warung Penang"
+  style width="700px" height="500px">
+  <img class="mySlides" src="image1/kleptokratt"
+  style width="700px" height="500px">
+  <img class="mySlides" src="image1/septembercafe"
+  style width="700px" height="500px">
+  
+</section>
+
+</right>
+<script>
+  // Automatic Slideshow - change image every  seconds
+  var myIndex = 0;
+  carousel();
+  
+  function carousel() {
+    var i;
+    var x = document.getElementsByClassName("mySlides");
+    for (i = 0; i < x.length; i++) {
+       x[i].style.display = "none";
+    }
+    myIndex++;
+    if (myIndex > x.length) {myIndex = 1}
+    x[myIndex-1].style.display = "block";
+    setTimeout(carousel, 2000);
+  }
+  function alertbox() {
+    alert("Thank you for your subscribing. We will let you know if there is any new information..")
+   }
+  </script>
+        </div>
+    </section>
+    <footer class="background">
+      <br>
+          <div class="footer form">
+            <label for="email">Subscribe to our website to get more interesting cafe</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email address">
+            <button type="submit" onclick="alertbox()">Submit</button>
+          </div>
+       
+    <p class="text-footer">
+      <br>
+      <center>
+        Copyright ©-All rights are reserved by Aesthetics Café.
+      </center>
+    </p>
+</footer>
+</body>
+</html>
